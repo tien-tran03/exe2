@@ -6,7 +6,7 @@ export default function Footer() {
       <p>
         Created by{' '}
         <Link href="https://nhanluong.dev" className="link">
-          Nhan Luong
+          Create by silk road
         </Link>
       </p>
     </div>
